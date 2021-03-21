@@ -21,5 +21,6 @@
 
 > > Inspector: til að bæta við eða breyta components í objects.
 * [youtube myndband af leik í gangi](https://youtu.be/ugavuwkoswc)
+## commentaðar skriftur
 ![](https://github.com/Egillari/leikjaforritun1/blob/main/forrleikverk1-1.JPG)
 ![](https://github.com/Egillari/leikjaforritun1/blob/main/forrleikverk1-2.JPG)
