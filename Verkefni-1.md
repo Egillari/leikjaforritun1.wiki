@@ -20,3 +20,4 @@
 > > Hierarchy: Gluggi þar sem hægt er að sjá alla objects inn í leiknum og í hvernig röð þeir eru settir
 
 > > Inspector: til að bæta við eða breyta components í objects.
+* [youtube myndband af leik](https://youtu.be/ugavuwkoswc)
