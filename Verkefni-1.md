@@ -10,17 +10,17 @@
 
 * Hvað er líkt og ólíkt með game object og e. prefab?: Það sem er líkt með þessu tvennu er að báðir hlutir eru Game objects. Nema hvað að prefab er game object sem er endurnýtanlegur þannig að ef gerðar eru breytingar á upprunalega hlutnum, breytast allir sem koma á eftir. Þetta einfaldar það að þurfa að búa til, t.d. margar hindranir og þurfa svo að litlu smáatriði. Í staðinn fyrir að þurfa manually breyta öllum, er bara einum breytt og hinir fylgja.
 
-> Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity:
-> > Scene view: hægt er að færa til objecta inn á senu. 
+## Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity:
+1. Scene view: hægt er að færa til objecta inn á senu. 
 
-> > Game view: þú sérð hvað þú myndir sjá ef leikurinn var í gangi og þú sérð í sjónarhorn frá myndavélina.
+1. Game view: þú sérð hvað þú myndir sjá ef leikurinn var í gangi og þú sérð í sjónarhorn frá myndavélina.
 
-> > Project: er tab sem sýnir þér 'Favourites','Assets' og 'Packages'.
+1. Project: er tab sem sýnir þér 'Favourites','Assets' og 'Packages'.
 
-> > Hierarchy: Gluggi þar sem hægt er að sjá alla objects inn í leiknum og í hvernig röð þeir eru settir
+1. Hierarchy: Gluggi þar sem hægt er að sjá alla objects inn í leiknum og í hvernig röð þeir eru settir
 
-> > Inspector: til að bæta við eða breyta components í objects.
-* [youtube myndband af leik í gangi](https://youtu.be/ugavuwkoswc)
+1. Inspector: til að bæta við eða breyta components í objects.
+* ## [youtube myndband af leik í gangi](https://youtu.be/ugavuwkoswc)
 ## commentaðar skriftur
 ![](https://github.com/Egillari/leikjaforritun1/blob/main/forrleikverk1-1.JPG)
 ![](https://github.com/Egillari/leikjaforritun1/blob/main/forrleikverk1-2.JPG)
